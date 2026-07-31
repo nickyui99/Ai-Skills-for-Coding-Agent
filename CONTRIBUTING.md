@@ -25,7 +25,8 @@ Before adding guidance, choose the module that owns the decision:
 - testing owns risk-based verification strategy and test-suite quality;
 - production readiness owns security, reliability, observability, rollout, and operations;
 - performance owns measurement, capacity, latency, throughput, and resource efficiency;
-- review owns finding validation, prioritization, and reporting.
+- review owns finding validation, prioritization, and reporting;
+- version control owns Git state, branches, staging, commit history, pull requests, merge strategy, and release tags.
 
 Keep a rule in one owning skill. Add a brief cross-reference or umbrella routing entry instead of copying the full rule into multiple skills.
 

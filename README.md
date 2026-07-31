@@ -16,6 +16,7 @@ The guidance is based on publicly documented practices common in mature, large-s
 | [`production-readiness`](skills/production-readiness/SKILL.md) | Prepare secure, observable, resilient, and reversible releases. |
 | [`performance-scalability`](skills/performance-scalability/SKILL.md) | Measure and improve latency, throughput, capacity, and resource use. |
 | [`code-review`](skills/code-review/SKILL.md) | Produce evidence-backed, prioritized, actionable review findings. |
+| [`git-version-control`](skills/git-version-control/SKILL.md) | Create safe branches, atomic commits, durable messages, pull requests, and release tags. |
 
 ## Why the suite is modular
 
@@ -34,7 +35,8 @@ code-quality-and-architecture (umbrella)
 ├── testing-strategy
 ├── production-readiness
 ├── performance-scalability
-└── code-review
+├── code-review
+└── git-version-control
 ```
 
 Every skill follows the same package shape:
@@ -111,6 +113,7 @@ Invoke a focused skill:
 
 ```text
 Use $testing-strategy to design coverage for this payment migration.
+Use $git-version-control to split this diff into atomic commits and draft the messages.
 ```
 
 Compose related skills explicitly:

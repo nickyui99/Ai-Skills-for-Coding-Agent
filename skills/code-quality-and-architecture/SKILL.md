@@ -1,6 +1,6 @@
 ---
 name: code-quality-and-architecture
-description: Coordinate broad software-engineering work across architecture, implementation quality, testing, production readiness, performance, and code review. Use for cross-cutting changes, repository-wide quality improvements, complex refactors, or requests that need several senior-engineering disciplines together. Prefer a focused subskill when the request concerns only one discipline.
+description: Coordinate broad software-engineering work across architecture, implementation quality, testing, production readiness, performance, code review, and version control. Use for cross-cutting changes, repository-wide quality improvements, complex refactors, or requests that need several senior-engineering disciplines together. Prefer a focused subskill when the request concerns only one discipline.
 ---
 
 # Code Quality and Architecture
@@ -18,6 +18,7 @@ Use the smallest sufficient set:
 - `$production-readiness` for security, observability, resilience, deployment, rollback, SLOs, and operational ownership.
 - `$performance-scalability` for measurement, capacity, latency, throughput, caching, concurrency, and load behavior.
 - `$code-review` for evidence-backed, prioritized review findings and final diff inspection.
+- `$git-version-control` for branches, staging, atomic commits, commit messages, pull requests, merge strategy, versions, and release tags.
 
 ## Compose broad changes
 
@@ -29,6 +30,7 @@ For a substantial feature or refactor:
 4. Use the testing skill to cover behavior and failure modes.
 5. Use the production and performance skills when the change affects live traffic, data, dependencies, or resource use.
 6. Use the review skill for the final diff.
+7. Use the version-control skill when the request includes preparing commits, publishing a branch or pull request, merging, or releasing a version.
 
 Do not invoke every module mechanically. Match rigor to blast radius, reversibility, uncertainty, and user impact.
 
