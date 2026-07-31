@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Architecture"
+  short_description: "Design clear, evolvable system boundaries"
+  default_prompt: "Use $software-architecture to evaluate and improve this system design."

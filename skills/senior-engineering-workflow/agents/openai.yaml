@@ -1,0 +1,4 @@
+interface:
+  display_name: "Senior Engineering Workflow"
+  short_description: "Lead scoped, high-quality engineering changes"
+  default_prompt: "Use $senior-engineering-workflow to plan and deliver this change with senior-level judgment."

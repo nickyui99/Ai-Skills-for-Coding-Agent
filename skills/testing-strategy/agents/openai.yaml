@@ -1,0 +1,4 @@
+interface:
+  display_name: "Testing Strategy"
+  short_description: "Design fast, reliable confidence-building tests"
+  default_prompt: "Use $testing-strategy to create a risk-based test plan for this change."

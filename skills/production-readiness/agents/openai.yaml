@@ -1,0 +1,4 @@
+interface:
+  display_name: "Production Readiness"
+  short_description: "Prepare safe, observable, resilient releases"
+  default_prompt: "Use $production-readiness to assess this change before release."

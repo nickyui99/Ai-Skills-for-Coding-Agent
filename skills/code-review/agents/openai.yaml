@@ -1,0 +1,4 @@
+interface:
+  display_name: "Senior Code Review"
+  short_description: "Review diffs for risk, quality, and safety"
+  default_prompt: "Use $code-review to review this change and prioritize actionable findings."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Performance and Scalability"
+  short_description: "Measure and improve systems under load"
+  default_prompt: "Use $performance-scalability to diagnose and improve this performance problem."
