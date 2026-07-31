@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implementation Quality"
+  short_description: "Write safe, maintainable production code"
+  default_prompt: "Use $implementation-quality to implement this behavior with explicit values, resources, dependencies, and quality gates."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Quality and Architecture"
+  short_description: "Route modular senior engineering practices"
+  default_prompt: "Use $code-quality-and-architecture to coordinate this cross-cutting software change."
