@@ -51,6 +51,53 @@ Create a new skill only when it has:
 - Do not claim private company practices or imply company endorsement.
 - Do not include secrets, credentials, caches, or machine-specific paths.
 
+## Commit messages
+
+This repository uses [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) for all new non-merge commits:
+
+```text
+<type>[optional scope][optional !]: <description>
+
+[optional body]
+
+[optional footer trailers]
+```
+
+Use lowercase types and scopes. Keep the header at 100 characters or fewer. Write the description in imperative form and explain motivation or tradeoffs in the body when they are not obvious.
+
+Accepted types:
+
+- `feat`: add backwards-compatible user-facing capability;
+- `fix`: correct user-visible behavior;
+- `docs`: change documentation only;
+- `test`: add or correct tests without changing production behavior;
+- `refactor`: restructure code without changing behavior;
+- `perf`: improve measured performance;
+- `build`: change build tooling or dependencies;
+- `ci`: change continuous-integration or delivery configuration;
+- `chore`: perform repository maintenance with no user-facing behavior;
+- `style`: change formatting without changing behavior;
+- `revert`: revert an earlier commit.
+
+Add `!` after the type or scope, or a `BREAKING CHANGE:` footer, for an incompatible change. Prefer a focused scope such as `skills`, `git`, or `task-tracker` when it improves clarity.
+
+Examples:
+
+```text
+feat(skills): add Git version control guidance
+fix(task-tracker): preserve completion timestamps
+ci(git): validate pull request commit messages
+chore(deps): update development tooling
+```
+
+Validate the commits on a local branch with:
+
+```text
+python scripts/check_commit_messages.py origin/main..HEAD
+```
+
+The `Conventional Commits` GitHub Actions workflow runs the same dependency-free validator against every new non-merge commit in a pull request.
+
 ## Validate changes
 
 Before opening a pull request:

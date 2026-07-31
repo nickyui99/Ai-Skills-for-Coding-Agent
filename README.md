@@ -137,4 +137,4 @@ JSON writes, risk-based tests, and a complete CLI smoke-test path.
 
 ## Contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for module-boundary rules, authoring conventions, and validation steps.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for module-boundary rules, authoring conventions, Conventional Commits, and validation steps.
