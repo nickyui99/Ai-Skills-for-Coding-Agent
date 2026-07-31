@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Version Control"
+  short_description: "Create safe, meaningful Git and GitHub history"
+  default_prompt: "Use $git-version-control to prepare, commit, and publish this change with a clear version-control history."
